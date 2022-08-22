@@ -51,3 +51,18 @@ CRIANDO LISTAS
         </ul>
     </p>
 li*X onde X é a quantidade de elementos e cria mais rápido
+
+Lista de definição
+<body>   
+<h2>Entenda as gírias paulistanas</h2>
+        <dl>
+            <dt>Ibira</dt>
+            <dd>O Parque do Ibirapuera</dd>
+            <dt>Daora</dt>
+            <dd>Bom, bacana, muito legal</dd>
+            <dt>Na faixa</dt>
+            <dd>Grátis</dd>
+            <dt>Osso</dt>
+            <dd>Difícil, complicado, complexo</dd>
+        </dl>
+</body>
