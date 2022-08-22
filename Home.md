@@ -66,3 +66,38 @@ Lista de definição
             <dd>Difícil, complicado, complexo</dd>
         </dl>
 </body>
+-----------------------------------------------------------------------
+p{
+    font-weight: 900;
+} ESSA FUNÇÃO VAI DEFINIR A GROSSURA DA FONTE E VAI DE 100 ATÉ 900, TAMBÉM PODE ESCREVER BOLD, BOLDER LIGHTER OU NORMAL
+-----------------------------------------------------------------------
+p{
+    font-style: italic (PODERIA SER OBLIQUE OU NORMAL);
+}
+-----------------------------------------------------------------------
+p{
+    color: rgb(255, 255, 255, AQUI VAI O VALOR DA OPACIDADE INDO DE 0 ATÉ 1.0 SENDO SEMPRE DECIMAL);
+}
+-----------------------------------------------------------------------
+p{
+    text-align: center;
+} PODE SER LEFT, RIGHT, CENTER OU JUSTIFY
+-----------------------------------------------------------------------
+h1{
+    text-transform: uppercase;
+}
+p{
+    text-transform: lowercase;
+} PODE SER UPPERCASE TUDO MAIÚSCULO, LOWERCASE TUDO MINÚSCULO OU CAPITALIZE QUE A PRIMEIRA LETRA DE CADA PALAVRA FICA MAIÚSCULA
+-----------------------------------------------------------------------
+h1{
+    letter-spacing: 5px;
+} DEFINE O ESPAÇAMENTO ENTRE AS LETRAS
+-----------------------------------------------------------------------
+word spacing
+DEFINE O ESPAÇAMENTO ENTRE AS PALAVRAS
+-----------------------------------------------------------------------
+p{
+    text-indent: 25px;
+} DEFINE O RECUO DA PRIMEIRA LINHA DE CADA PARÁGRAFO
+-----------------------------------------------------------------------
