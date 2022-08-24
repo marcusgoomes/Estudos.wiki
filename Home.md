@@ -101,9 +101,18 @@ p{
     text-indent: 25px;
 } DEFINE O RECUO DA PRIMEIRA LINHA DE CADA PARÁGRAFO
 -----------------------------------------------------------------------
-
+margin dentro de div se for 20px 30px 40px 50px
+20px seria margem pra cima
+30 pra direita
+40 pra baixo
+50 pra esquerda
 -----------------------------------------------------------------------
-
+Reset CSS
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 -----------------------------------------------------------------------
 
 -----------------------------------------------------------------------
