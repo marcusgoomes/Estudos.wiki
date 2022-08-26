@@ -114,7 +114,17 @@ Reset CSS
     box-sizing: border-box;
 }
 -----------------------------------------------------------------------
-
+.classeteste{
+    width: 500px;
+    height: 100px;
+    background-color: aqua;
+    margin: 20px;
+    border: 1px solid;
+    padding: 10px;
+    box-sizing: border-box;
+}
 -----------------------------------------------------------------------
-
+<div class="classeteste">1</div>
+    <div>2</div>
+    <div>4</div>
 -----------------------------------------------------------------------
