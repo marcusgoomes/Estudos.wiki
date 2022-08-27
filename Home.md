@@ -139,3 +139,25 @@ Sempre que usar PADDING usar o box-sizing
 -----------------------------------------------------------------------
 DIV é um elemento block, ou seja, ocupa todo o espaço da linha onde está
 Quando criada, ela tem o tamanho exato de seu conteúdo
+-----------------------------------------------------------------------
+Comentário em HTML: <!-- + ENTER ou command + k + c
+Comentário em CSS: /* */ ou command + k + c
+-----------------------------------------------------------------------
+div {
+      max-width: 300px;
+      min-width: 100px;
+      max-height: 300px;
+      min-height: 200px; 
+      border: 5px solid #dc143c;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+MAX e MIN definem as larguras e alturas máximas que um elemento pode ter quando exibido no navegador, funciona pelo que entendi, principalmente pra responsividade da tela quando em dispositivos móveis
+-----------------------------------------------------------------------
+OVERFLOW define o que acontecerá quando um conteúdo for maior que a div
+<img width="943" alt="image" src="https://user-images.githubusercontent.com/111567346/187026149-f0fd5fb9-964a-4662-bc5f-4e93a430f164.png">
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
