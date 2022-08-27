@@ -129,6 +129,7 @@ MARGIN é a borda externa, distância da div para os outros elementos
 
 BORDER é como se fosse a moldura
 única ou pode ser top, right, bottom, left
+BORDER-RADIUS arredonda os cantos de uma borda
 
 PADDING é a margem interna (preenchimento) da div
 Sempre que usar PADDING usar o box-sizing
@@ -157,7 +158,18 @@ MAX e MIN definem as larguras e alturas máximas que um elemento pode ter quando
 OVERFLOW define o que acontecerá quando um conteúdo for maior que a div
 <img width="943" alt="image" src="https://user-images.githubusercontent.com/111567346/187026149-f0fd5fb9-964a-4662-bc5f-4e93a430f164.png">
 -----------------------------------------------------------------------
-
+box-shadow: deslocamento horizontal, deslocamento vertical, desfoque, extensão, cor
+<img width="934" alt="image" src="https://user-images.githubusercontent.com/111567346/187026406-8c360c37-8029-4faa-91a8-13b6d5b7ea52.png">
 -----------------------------------------------------------------------
+body {
+background-image: url(../images/fundo-ibirapuera.jpg);
+}
 
+Essa função insere uma imagem de background
+
+body {
+background-image: url(../images/fundo-ibirapuera.jpg);
+background-repeat: no-repeat; (AQUI VAI DEIXAR DE REPETIR A IMAGEM PRA PREENCHER O ELEMENTO TODO)
+background-size: cover; (AQUI SE EU DIMINUIR O ZOOM, ELE NÃO DIMINUI O BACKGROUND TBM, ELE MANTÉM)
+}
 -----------------------------------------------------------------------
