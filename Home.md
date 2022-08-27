@@ -169,7 +169,38 @@ Essa função insere uma imagem de background
 
 body {
 background-image: url(../images/fundo-ibirapuera.jpg);
-background-repeat: no-repeat; (AQUI VAI DEIXAR DE REPETIR A IMAGEM PRA PREENCHER O ELEMENTO TODO)
+background-repeat: no-repeat; (AQUI VAI DEIXAR DE REPETIR A IMAGEM PRA PREENCHER O ELEMENTO TODO, PODERIA SER REPEAT-X PARA REPETIR SÓ NO EIXO X, OU FAZER O MESMO COM Y)
 background-size: cover; (AQUI SE EU DIMINUIR O ZOOM, ELE NÃO DIMINUI O BACKGROUND TBM, ELE MANTÉM)
 }
+-----------------------------------------------------------------------
+background-position: pode ser em px, %, pode ser também por exemplo middle center ou top center;
+-----------------------------------------------------------------------
+background-attachment: a imagem ficará fixa se for fixed ou scroll para acompanhar o rolamento da página;
+-----------------------------------------------------------------------
+div {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100px 100px;
+ }
+    div {
+    background-repeat: no-repeat;
+    background-position: center 50px;
+    background-size: contain;
+ }
+    div {
+    background-repeat: no-repeat;
+    background-position: center 50px;
+    background-size: cover;
+ }
+
+px define tamanho máximo em altura e largura
+contain tentará ocupar a caixa toda, caso não preencha toda, veremos a cor de fundo da caixa
+cover vai preencher a caixa toda, independente do tamanho do container
+-----------------------------------------------------------------------
+usar background-image quando a imagem não tiver interação com o usuário e img quando houver
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
 -----------------------------------------------------------------------
