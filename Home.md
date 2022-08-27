@@ -123,8 +123,19 @@ Reset CSS
     padding: 10px;
     box-sizing: border-box;
 }
+
+MARGIN é a borda externa, distância da div para os outros elementos
+única ou pode ser top, right, bottom, left
+
+BORDER é como se fosse a moldura
+única ou pode ser top, right, bottom, left
+
+PADDING é a margem interna (preenchimento) da div
+Sempre que usar PADDING usar o box-sizing
 -----------------------------------------------------------------------
 <div class="classeteste">1</div>
     <div>2</div>
     <div>4</div>
 -----------------------------------------------------------------------
+DIV é um elemento block, ou seja, ocupa todo o espaço da linha onde está
+Quando criada, ela tem o tamanho exato de seu conteúdo
