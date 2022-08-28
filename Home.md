@@ -213,4 +213,41 @@ ul li por exemplo se eu quiser formatar as LI's dentro de uma UL
 ~ quando quero formatar todos os próximos elementos depois de uma tag, se for div ~ p formata todos os p's depois de uma div
 > quando quero formatar os descendentes diretos, se for .container > p formato somente os p's dentro da class container
 -----------------------------------------------------------------------
+PSEUDOCLASSES
+hover pra mostrar quando o cursos estiver em cima
+
+nth-child
+.box p:nth-child(4){
+       background-color: #DC143c;
+       color: #fff;
+    } SERIA PARA DEIXAR SOMENTE O 4º PARÁGRAFO COM CONFIGURAÇÕES DIFERENTES
+PODE USAR ODD PARA PARÁGRAFOS ÍMPARES E EVEN PARA PARÁGRAFOS PARES
+
+first-child 
+deixa o primeiro elemento com configurações diferentes
+
+last-child
+deixa o último elemento com configurações diferentes
 -----------------------------------------------------------------------
+PSEUDOELEMENTOS
+
+.box p::first-line{
+        background-color: #dc143c;  
+        color: #fff;
+    } APLICA CONFIGURAÇÕES DIFERENTES APENAS NA PRIMEIRA LINHA DE UM PARÁGRAFO, POR EXEMPLO
+
+AFTER E BEFORE SERVEM PARA APLICAR ALGO ANTES OU DEPOIS DE UM DETERMINADO ELEMENTO, EXEMPLO ABAIXO ELE APLICA UMA LINHA DEPOIS DE UM H2
+h2::after {
+        content: '';
+        width: 150px;
+        height: 3px;
+        background-color: #FFF;       
+        margin: 20px auto 10px;
+        display: block;
+    }
+
+SELECTION APLICARÁ UMA FORMATAÇÃO DIFERENTE ASSIM QUE UMA PARTE DO CONTEÚDO FOR SELECIONADA
+.container p::selection{
+        background-color: #1f1f68;
+        color: #fff;        
+    }
