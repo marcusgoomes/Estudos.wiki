@@ -199,8 +199,18 @@ cover vai preencher a caixa toda, independente do tamanho do container
 -----------------------------------------------------------------------
 usar background-image quando a imagem não tiver interação com o usuário e img quando houver
 -----------------------------------------------------------------------
-
+        <tr>
+            <!-- replicaria na coluna 3 o conteúdo chamado "Com café" -->
+            <td rowspan="3">Com café</td>
+        </tr>
 -----------------------------------------------------------------------
-
+Seletores:
+ID usa com = e só uma tag pode ter um ID, não se replica
+CLASS usa com . e várias tags podem ter a mesma class
+* aplica formatações em todos os elementos de uma página, é como se fosse um reset
+ul li por exemplo se eu quiser formatar as LI's dentro de uma UL
++ quando quero formatar o próximo elemento depois de uma tag, se for ul + p formata o próximo p depois de uma UL
+~ quando quero formatar todos os próximos elementos depois de uma tag, se for div ~ p formata todos os p's depois de uma div
+> quando quero formatar os descendentes diretos, se for .container > p formato somente os p's dentro da class container
 -----------------------------------------------------------------------
 -----------------------------------------------------------------------
