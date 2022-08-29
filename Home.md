@@ -305,3 +305,68 @@ stretch DEIXARÁ OS ITENS COM A MESMA ALTURA DO ELEMENTO PAI, PARA ISSO, OS FLEX
 baseline DEIXARÁ OS ITENS COM A ALTURA DE ACORDO COM O CONTEÚDO QUE RECEBEREM, OS FLEX ITENS NÃO PODEM TER ALTURA DECLARADA
 
 flex-grow
+DEFINE A LARGURA DOS FLEX ITENS SENDO QUE O VALOR 0 É O PADRÃO, 1 ELES TENTARÃO TER A MESMA LARGURA E ASSIM VAI
+
+flex-basis
+DEFINE A LARGURA DOS FLEX ITENS CASO EXISTA ESPAÇO SUFICIENTE
+
+order
+.container{
+      display: flex;
+      align-items: baseline;
+}
+.box-um{order:3;}
+.box-dois{order:4;}
+.box-tres{order:1;}
+.box-quatro{order:2;}
+DEFINE A ORDEM QUE OS ELEMENTOS SERÃO MOSTRADOS SEM PRECISAR ALTERAR O CÓDIGO HTML
+
+position
+DEFINE A POSIÇÃO QUE UM ELEMENTO FICARÁ EM RELAÇÃO AO BODY OU AO SEU ELEMENTO PAI, TEM DE TER VALORES PARA TOP, RIGHT, BOTTOM E LEFT
+
+position relative
+.box-um{position: relative; top: 50px;}
+.box-dois{position: relative; left: 150px;}
+.box-tres{position: relative; left: 250px;}
+NESSE ÚLTIMO FICARÁ 250px À ESQUERDA DE SUA POSIÇÃO ORIGINAL
+
+position absolute
+.box-um{background: #777;}
+.box-dois{background: #888; 
+          position: absolute; 
+          top: 0; 
+          right: 0;}
+.box-tres{background: #999;}
+NESSE CASO FICARÁ NA EXTREMA DIREITA DO BODY, COLOCA O ELEMENTO ONDE QUISER
+OBS: SE COLOCARMOS RELATIVE NO ELEMENTO PAI, A POSIÇÃO ABSOLUTA DO ELEMENTO FILHO SERÁ EM RELAÇÃO AO PAI E NÃO EM RELAÇÃO AO BODY
+
+position fixed
+<body> 
+ <div class="box box-um">Fixo na tela</div>
+ <h2>Projeto Traveller</h2>        
+</body>
+.box-um {
+    position: fixed;
+    top: 0;
+    left: 0;
+    }
+NÃO IMPORTA O QUE ACONTEÇA, FICARÁ FIXO NA TELA NAQUELA POSIÇÃO
+
+z-index
+.box-um{
+         background: #777;
+         position: relative;
+         left: 30px;}
+.box-dois{
+          background: #888;position: 
+          relative;
+          left: 60px; 
+          top: -90px; 
+          z-index: 1;}
+.box-tres{
+          background: #999;position: 
+          relative; 
+          left: 90px; 
+          top: -180px;}
+Z-INDEX PADRÃO É 0 E ACIMA DISSO QUEM TIVER O MAIOR VALOR TERÁ SOBREPOSIÇÃO, É O FAMOSO "PUXAR ELEMENTO PRA FRENTE"
+
