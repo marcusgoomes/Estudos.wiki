@@ -251,3 +251,7 @@ SELECTION APLICARÁ UMA FORMATAÇÃO DIFERENTE ASSIM QUE UMA PARTE DO CONTEÚDO 
         background-color: #1f1f68;
         color: #fff;        
     }
+-----------------------------------------------------------------------
+Fonts Awesome
+PEGA O LINK DA IMAGEM QUE QUISER NESSE SITE: https://fontawesome.com/
+COLOCA NO HEAD O DO HTML O CÓDIGO PRA ALGUM SERVIDOR REPLICADOR DE FONT AWESOME CDN
