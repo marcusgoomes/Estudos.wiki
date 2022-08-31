@@ -369,4 +369,28 @@ z-index
           left: 90px; 
           top: -180px;}
 Z-INDEX PADRÃO É 0 E ACIMA DISSO QUEM TIVER O MAIOR VALOR TERÁ SOBREPOSIÇÃO, É O FAMOSO "PUXAR ELEMENTO PRA FRENTE"
+-----------------------------------------------------------------------
+<!-- action é o endereço de um script, method="get para pesquisas pois aparece na barra de URL e o post não aparece" id="identificador único" -->
+    <form action=" " method="post" name="forms1" id="lp1">
+        <!-- A tag fieldset hierarquiza um conjunto de dados que tenham relação entre si -->
+        <fieldset>
+            <!-- Insere uma legenda no elemento fieldset
+            <legend>
+                Dados pessoais
+            </legend>
+             -->
+             
+             <!-- label serve definir o título do campo, for é para onde vai aquele dado, placeholder é o espelho do campo, required o torna obrigatório, autofocus quer dizer que o cursor vai ficar automaticamente ali-->
+            <p>
+             <label for="nome">Seu nome: </label>
+             <input type="text" id="nome" placeholder="Ex: Usuario123" required autofocus>
+            </p>
 
+            <!-- maxlength define o número máximo de caracteres no campo -->
+            <p>
+             <label for="senha">Senha: </label>
+             <input type="password" id="senha" placeholder="Ex: senha123" required maxlength="5">
+            </p>
+        </fieldset>
+
+    </form>
