@@ -391,6 +391,40 @@ Z-INDEX PADRÃO É 0 E ACIMA DISSO QUEM TIVER O MAIOR VALOR TERÁ SOBREPOSIÇÃO
              <label for="senha">Senha: </label>
              <input type="password" id="senha" placeholder="Ex: senha123" required maxlength="5">
             </p>
+
+            <!-- input de caixa de seleção -->
+            <p>Selecione o quarto: 
+            <select id="quarto" required>
+                <option value="0">Selecione uma opção</option>
+                <option value="1">Suíte com Varanda</option>
+                <option value="2">Quarto</option>
+            </select>
+            </p>
+
+            <!-- campo datalist onde você pesquisa digitando e ele encontra o termo a partir do que você digitou -->
+            <p>
+                <label for="comodidade">Seleciona uma comodidade de cortesia: </label>
+                <input list="comodidades" id="comodidade" required name="comodidade">
+                <datalist id="comodidades">
+                    <option value="Elevador"></option>
+                    <option value="Vista mar"></option>
+                    <option value="Vista jardim"></option>
+                    <option value="Café incluso"></option>
+                    <option value="Hidromassagem"></option>
+                </datalist>
+            </p>   
+
+            <!-- campo textarea para textos maiores -->
+            <p>
+                <label for="comentario">Deixe sua mensagem: </label>
+                <textarea name="comment" id="comentario"></textarea>
+            </p>
+
+            <!-- inserir botão de duas formas -->
+            <button type="submit">Enviar dados!</button>
+            <button type="reset">Limpar dados</button>
+            <input type="button" value="Enviar dados 2">
+                
         </fieldset>
 
     </form>
